@@ -1,0 +1,21 @@
+# dot files
+/.vscode
+/.eide
+
+# project out
+/build
+/bin
+/obj
+/out
+
+# eide template
+*.ept
+*.eide-template
+/1212.code-workspace
+/Listings
+/Objects
+/.clangd
+/.clang-format
+/1212.uvguix.bashenli
+/1212.uvoptx
+/EventRecorderStub.scvd
